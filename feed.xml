@@ -1,0 +1,865 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Vulnerability Feed - vulnérabilités critiques</title>
+    <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+    <description>Veille des vulnérabilités critiques</description>
+    <language>fr</language>
+    <atom:link href="https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 19:08:00 +0100</lastBuildDate>
+    <item>
+      <title>CVE-2026-94302 / CVE-2026-94303 - Janitza UMG série PRO : écritures de configuration sans authentification et firmware non signé (VDE-2026-106)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-94302</link>
+      <guid isPermaLink="false">232181970f6757a15c07c8f462936881ce17c6b3adcbf573c161fc294281f4f3</guid>
+      <pubDate>Thu, 10 Dec 2026 19:08:00 +0100</pubDate>
+      <description>Produit : Janitza UMG 509-PRO, 512-PRO, 604-PRO, 605-PRO (firmware r5.030 et antérieurs) | CVE : CVE-2026-94302 / CVE-2026-94303 | CVSS : 9.8 / 9.8 (v3.1) | Exploitation : Aucune exploitation connue, non KEV, aucun correctif prévu (produits arrêtés)</description>
+    </item>
+    <item>
+      <title>CVE-2026-141215 (liée : CVE-2026-141213) - Dropfiles (extension Joomla) : envoi de fichier dangereux via l'upload fragmenté</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141215</link>
+      <guid isPermaLink="false">b84afb95e3e1d2f410ca5c0269388ff9892a77a13ebadfc7e7cc421781cdcb39</guid>
+      <pubDate>Thu, 10 Dec 2026 19:08:00 +0100</pubDate>
+      <description>Produit : JoomUnited Dropfiles 1.0.0 à 6.5.15 (141213 : jusqu'à 6.5.17) | CVE : CVE-2026-141215 (liée : CVE-2026-141213) | CVSS : 9.0 (v4.0) | Exploitation : Aucune exploitation connue, non KEV, correctif 6.5.16 (6.5.18 recommandée)</description>
+    </item>
+    <item>
+      <title>CVE-2026-147577 - MISE À JOUR : FortiManager / FortiAnalyzer, contournement d'authentification GUI (FG-IR-26-290), ajout au CISA KEV</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147577</link>
+      <guid isPermaLink="false">92d0abc486f881af858d4c3737e73bcedad8210751343b9dbf6aa8ef09ecee28</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:00 +0100</pubDate>
+      <description>Produit : FortiManager / FortiAnalyzer 8.0.1-8.0.2 et 7.6.8 | CVE : CVE-2026-147577 | CVSS : 9.6 (Fortinet) / 9.8 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-10, échéance 2026-12-13 ; sources secondaires), correctifs 8.0.3 / 7.6.9</description>
+    </item>
+    <item>
+      <title>CVE-2026-0342 - MISE À JOUR : PAN-OS SAML, vérification de signature incorrecte, ajout au CISA KEV</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-0342</link>
+      <guid isPermaLink="false">4c9c1f8e1c46cf14a3a2e99ba5513815c12fc55d0f79018870aad2ec95a4c2c2</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:00 +0100</pubDate>
+      <description>Produit : Palo Alto PAN-OS, Panorama, Prisma Access (profil SAML actif) | CVE : CVE-2026-0342 | CVSS : 8.3 (v4.0) | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-10, échéance 2026-12-24 ; sources secondaires), correctifs disponibles</description>
+    </item>
+    <item>
+      <title>CVE-2026-111182 / CVE-2026-111186 / CVE-2026-111189 (+ CVE-2026-120505 / CVE-2026-120506) - MISE À JOUR : orjson (CERT/CC VU#691395), divulgation Trail of Bits avec PoC ; nouvelles CVE ; failles aussi à la désérialisation</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-111182</link>
+      <guid isPermaLink="false">8482b305df497e36b69b5612a26a2e6613fced160e5f19d8c9bf1c0e2a5054a1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:00 +0100</pubDate>
+      <description>Produit : Bibliothèque Python orjson jusqu'à 3.13.0 | CVE : CVE-2026-111182 / CVE-2026-111186 / CVE-2026-111189 (+ CVE-2026-120505 / CVE-2026-120506) | CVSS : non évalué | Exploitation : PoC public, aucune exploitation rapportée, aucun correctif officiel (fork meteorjson)</description>
+    </item>
+    <item>
+      <title>CVE-2026-133995 - LM Studio : injection de code via schéma d'outil MCP, RCE sans authentification (ZDI-26-1121)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133995</link>
+      <guid isPermaLink="false">19e92879c6e15b64610eb59eb2512eebcb2ba75683e42dd7d0e2df845358e29b</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:00 +0100</pubDate>
+      <description>Produit : LM Studio avant 0.4.16 | CVE : CVE-2026-133995 | CVSS : 9.8 | Exploitation : Aucune exploitation connue (exploitée à Pwn2Own), non KEV, correctif 0.4.16</description>
+    </item>
+    <item>
+      <title>CVE-2026-141110 / CVE-2026-141111 / CVE-2026-141112 / CVE-2026-141113 / CVE-2026-141122 / CVE-2026-141123 (+ 8 CVE High) - Citrix décembre 2026 : NetScaler ADC / Gateway (débordements mémoire, RCE possible), SVM (contournement d'authentification), Console (débordements et injection) ; CTX697390 / CTX697402</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141110</link>
+      <guid isPermaLink="false">781ef5c67ef5b32a2e96c754e3a86922aa7299cc2b50c6a110301499e17f36bf</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:00 +0100</pubDate>
+      <description>Produit : NetScaler ADC, Gateway, SVM &lt; 14.1-73.64 / 13.1-64.43 ; NetScaler Console &lt; 14.1-74.36 | CVE : CVE-2026-141110 / CVE-2026-141111 / CVE-2026-141112 / CVE-2026-141113 / CVE-2026-141122 / CVE-2026-141123 (+ 8 CVE High) | CVSS : 9.4 / 9.3 / 9.3 / 9.3 / 9.4 / 9.4 (v4.0) | Exploitation : Aucune exploitation connue, non KEV, correctifs disponibles</description>
+    </item>
+    <item>
+      <title>CVE-2026-149307 / CVE-2026-149308 - Routeur D-Link DIR-868L : injections de commandes OS non authentifiées (dont ssdpcgi)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-149307</link>
+      <guid isPermaLink="false">300fba4c2f1103572d28f96ae541735d0d9f59ee07d4540523a30b1c1727d487</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:00 +0100</pubDate>
+      <description>Produit : D-Link DIR-868L 2.01b05 à 2.05WW | CVE : CVE-2026-149307 / CVE-2026-149308 | CVSS : 10.0 (VulDB) | Exploitation : PoC public, aucune attaque rapportée, non KEV, aucun correctif indiqué (agrégateur)</description>
+    </item>
+    <item>
+      <title>CVE-2026-149483 - Reposilite : contournement d'authentification LDAP par mot de passe vide</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-149483</link>
+      <guid isPermaLink="false">dfe1aa75240ae24c2d380da2c0887f780ff41cd14520d979eecd824a25bef7c2</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:00 +0100</pubDate>
+      <description>Produit : Reposilite 3.0.0 à avant 3.6.7 (authentification LDAP) | CVE : CVE-2026-149483 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) | Exploitation : Aucune exploitation connue, non KEV, correctif 3.6.7 (agrégateur)</description>
+    </item>
+    <item>
+      <title>CVE-2026-149466 - Grav CMS : contournement d'autorisation dans les formulaires Flex de pages</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-149466</link>
+      <guid isPermaLink="false">42f75dc0c2cb5ec6232d3f48ca56d9535765483ba1761d131d6c073c19198eb7</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:00 +0100</pubDate>
+      <description>Produit : Grav 2.0.0 à avant 2.2.35 | CVE : CVE-2026-149466 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) (VulnCheck) | Exploitation : Aucune exploitation connue, non KEV, correctif 2.2.35 (agrégateur)</description>
+    </item>
+    <item>
+      <title>CVE-2026-95856 / CVE-2026-95855 / CVE-2026-95858 - CircleCI MCP Server : injection de commandes dans run_evaluation_tests (+ DNS rebinding, mode distant sans authentification)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-95856</link>
+      <guid isPermaLink="false">46777ef7d683b9e787e31a98412f1c2b9ba340dfaccbfd60a0abe2d474ed0f21</guid>
+      <pubDate>Thu, 10 Dec 2026 16:07:00 +0100</pubDate>
+      <description>Produit : @circleci/mcp-server-circleci (npm) avant 0.19.2 | CVE : CVE-2026-95856 / CVE-2026-95855 / CVE-2026-95858 | CVSS : 9.5 / 9.0 / 9.0 (v4.0) | Exploitation : PoC public (2026-12-10, Sploitus), aucune exploitation rapportée, non KEV, correctif disponible</description>
+    </item>
+    <item>
+      <title>CVE-2026-144879 / CVE-2026-144878 - Payara Server : injection Expression Language (gadget handler) et injection de code via la console d'administration</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-144879</link>
+      <guid isPermaLink="false">64897f7b56ab63fabf7b518cf0899cdaa5dc9b86c881fc49732cc5d65787f2f8</guid>
+      <pubDate>Thu, 10 Dec 2026 16:07:00 +0100</pubDate>
+      <description>Produit : Azul Payara Server 4.1.2.191, 5.x, 6.x, 7.x (corrigé en 4.1.2.191.60 / 5.92.0 / 6.43.0 / 7.5.0 / 7.2026.12) | CVE : CVE-2026-144879 / CVE-2026-144878 | CVSS : 9.6 / 9.1 (v3.1) | Exploitation : Aucune exploitation connue, non KEV, correctifs disponibles</description>
+    </item>
+    <item>
+      <title>CVE-2026-130636 - Infocob CRM Forms (plugin WordPress) : envoi de fichier arbitraire non authentifié, RCE possible</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-130636</link>
+      <guid isPermaLink="false">62928f0839f4230694ca0b70bfd77987f3fb2e8ae2918e9a42b352b164af6b13</guid>
+      <pubDate>Thu, 10 Dec 2026 16:07:00 +0100</pubDate>
+      <description>Produit : Infocob CRM Forms 2.7.0 et antérieures | CVE : CVE-2026-130636 | CVSS : 9.8 (v3.1, Wordfence) | Exploitation : Aucune exploitation connue, non KEV, aucun correctif indiqué (agrégateurs)</description>
+    </item>
+    <item>
+      <title>CVE-2026-105215 (alias CVE-2026-110801) - ZITADEL Login V1 : pré-détournement de compte via faux retour de fournisseur d'identité externe (GHSA-738m-7888-jfv8)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-105215</link>
+      <guid isPermaLink="false">c23512dc861febbf2c4e3d90d47de7ab8153e45b11a6df7673749aae4e43f8bd</guid>
+      <pubDate>Thu, 10 Dec 2026 16:07:00 +0100</pubDate>
+      <description>Produit : ZITADEL 3.0.0 à 3.4.13 ; 4.0.0 à 4.16.1 | CVE : CVE-2026-105215 (alias CVE-2026-110801) | CVSS : 9.1 (v3.1) | Exploitation : Exploitation non précisée, non KEV, correctifs 3.4.14 / 4.16.2</description>
+    </item>
+    <item>
+      <title>n8n : pollution de prototype menant à une exécution de code sur l'hôte par un membre (GHSA-wmc2-39vm-5q69)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">2779e3ed03e6dd5a538dcf40a4d730e0030a1894dc05631601811b5f9bcf2308</guid>
+      <pubDate>Thu, 10 Dec 2026 15:06:00 +0100</pubDate>
+      <description>Produit : n8n (corrigé en 1.123.106 / 2.50.9 ; images Docker aussi 3.5.6 / 3.6.1) | CVE : non attribuée | CVSS : 8.7 (v4.0) ; High selon n8n | Exploitation : Exploitation non précisée, KEV non référencée, correctif disponible</description>
+    </item>
+    <item>
+      <title>CVE-2026-116625 - LocateAndFilter (plugin WordPress) : envoi de fichier menant à une RCE non authentifiée (GHSA-hgfm-7jv9-9698)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-116625</link>
+      <guid isPermaLink="false">0d60b39569cf253a29511955cbbc21832a157ccff20f84fbaa6dd3fc2e389dda</guid>
+      <pubDate>Thu, 10 Dec 2026 14:06:00 +0100</pubDate>
+      <description>Produit : LocateAndFilter 1.7.1 et antérieures | CVE : CVE-2026-116625 | CVSS : 9.8 (v3.1, Wordfence) | Exploitation : Aucune exploitation connue, non KEV, aucun correctif identifié (confirmation agrégateurs)</description>
+    </item>
+    <item>
+      <title>CVE-2026-120352 - Apache Airflow FAB : contournement d'authentification sur /auth/token (comptes sans mot de passe local)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-120352</link>
+      <guid isPermaLink="false">edeae1b32f11265635adc4550785cbbbb3552b365d996701fa78f72e14ea9dc4</guid>
+      <pubDate>Thu, 10 Dec 2026 14:06:00 +0100</pubDate>
+      <description>Produit : apache-airflow-providers-fab 2.0.0 à avant 3.12.0 | CVE : CVE-2026-120352 | CVSS : non précisé (Critique selon Apache) | Exploitation : Aucune exploitation connue, pas de PoC public, non KEV, correctif 3.12.0</description>
+    </item>
+    <item>
+      <title>CVE-2026-142369 - ChromicPDF (bibliothèque Elixir) : désérialisation de données non fiables</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142369</link>
+      <guid isPermaLink="false">b7cf69e7731e284958363f113fdd561c9ed50000d3a9e4916ccc4fdbb5a18ff8</guid>
+      <pubDate>Thu, 10 Dec 2026 14:06:00 +0100</pubDate>
+      <description>Produit : chromic_pdf 1.15.0 à avant 1.18.0 | CVE : CVE-2026-142369 | CVSS : 9.2 (v4.0, EEF) | Exploitation : Aucune exploitation connue, non KEV, correctif 1.18.0 (confirmation agrégateur)</description>
+    </item>
+    <item>
+      <title>CVE-2026-145705 - MISE À JOUR : IIS2Bleed, exploitation possible observée (Blumira) et dépôts PoC publics non vérifiés</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145705</link>
+      <guid isPermaLink="false">bd5b5e44031cf345f1e579fd5f8ac72fce29a43c74db967e960b94ebac777449</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : Windows HTTP.sys / Microsoft IIS (correctif du 2026-12-08) | CVE : CVE-2026-145705 | CVSS : 7.5 (Microsoft) ; 9.8 pour la chaîne selon les chercheurs | Exploitation : Exploitation probable (Blumira, 2026-12-09), chemin d'attaque non confirmé, non corroborée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-148955 / CVE-2026-148952 / CVE-2026-148954 - Routeurs D-Link DIR-2150 (injection de commandes), DIR-685 (dépassement de pile cm.cgi), DIR-816 (mise à jour firmware non vérifiée)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-148955</link>
+      <guid isPermaLink="false">e6ae36b1ab74f224c9fcfab87b8c65655c7c1313aea71286ca8c497a2bd487bf</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : D-Link DIR-2150 1.06B01 ; DIR-685 1.01 et 2.02b02 ; DIR-816 1.01CNB04 | CVE : CVE-2026-148955 / CVE-2026-148952 / CVE-2026-148954 | CVSS : 10.0 / 9.9 / 9.1 (v3.1) | Exploitation : Exploit public signalé pour DIR-685 et DIR-816, aucune attaque rapportée (agrégateurs uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-148490 - Jenkins Git client Plugin : injection de commandes OS via URL de push / refspec (SECURITY-4266)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-148490</link>
+      <guid isPermaLink="false">d745ca263dcd4da35b329a8d3c9646f239a7d1101fd5304eea88d140c0a2134d</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : Jenkins Git client Plugin 6.7.1 et antérieures (corrigé en 6.7.2) | CVE : CVE-2026-148490 | CVSS : non précisé (High selon Jenkins) | Exploitation : Aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-83824 - IXP Manager : exécution de code via templates du Peering Manager (compte requis)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-83824</link>
+      <guid isPermaLink="false">bd1a178901aee1499486223a8751d756c7f0983583b2335a4140c9d2fd094a1c</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : INEX IXP Manager à partir de 4.7.1 (corrigé en 7.3.1) | CVE : CVE-2026-83824 | CVSS : 9.9 (v3.1) | Exploitation : Aucune exploitation connue, non KEV (agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-129842 - windesk.fm (Signum Teknoloji) : injection SQL</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-129842</link>
+      <guid isPermaLink="false">79bb133280ddbcbc342a50e242dc37e6e0dc8e3e3d44615598161b6f92b9e6bf</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : windesk.fm (déploiements du 2026-02-27 au 2026-12-01) | CVE : CVE-2026-129842 | CVSS : 9.8 | Exploitation : Aucune exploitation rapportée, non KEV (agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>Power BI Report Server : zero-day de fuite de machineKey menant à une RCE par ViewState (Zscaler, campagne Cairn)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">2f7b5d034c2c6b7c325a3fb18c1e50efa08c77bda076a954ec1db86df31267ce</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : Microsoft Power BI Report Server (versions non précisées) | CVE : non attribuée | CVSS : non évalué | Exploitation : Exploitation active observée (Zscaler, sept.-nov. 2026), correctif non précisé, KEV non référencée</description>
+    </item>
+    <item>
+      <title>CVE-2026-129245 (chaîne : CVE-2026-129242 / 129243 / 129244 / 120705) - GeoServer : chaîne RCE non authentifiée via requêtes WFS stockées / clé remember-me prévisible (avis GHSA du 2026-12-09)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-129245</link>
+      <guid isPermaLink="false">e5685907251f49bf5063e03a5b7bfc84242042d58a8171bc29eff62ff7ea97f1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : GeoServer avant 2.27.7, 2.28.6, 3.0.2 | CVE : CVE-2026-129245 (chaîne : CVE-2026-129242 / 129243 / 129244 / 120705) | CVSS : 9.8 (v3.1, GHSA) / 9.2 (v4.0) | Exploitation : Exploitation active de la chaîne (watchTowr) ; CISA KEV pour 129243 et 120705 (2026-11-27)</description>
+    </item>
+    <item>
+      <title>CVE-2026-94182 / CVE-2026-85099 / CVE-2026-6894 (+ 5 autres) - PaperCut NG/MF : bulletin du 10 décembre (contournement d'authentification Release Station, usurpation de Site Server, mise à jour Print Deploy)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
+      <guid isPermaLink="false">f840570b319141181cdbd54342e867197b262d77d1125f86fdd63aa6fc513512</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : PaperCut NG/MF (corrigé en 26.0.7 / 25.0.14) | CVE : CVE-2026-94182 / CVE-2026-85099 / CVE-2026-6894 (+ 5 autres) | CVSS : 9.3 / 9.2 / 9.0 (v4.0) | Exploitation : Aucune exploitation connue (PaperCut), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-147791 / CVE-2026-147792 - OpenL Studio : RCE non authentifiée (injection EL et classeur Excel piégé)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147791</link>
+      <guid isPermaLink="false">2e71c129bb64ecbef934f75d6b5eedf76227cac52723afe18b2bed188f8d3ba1</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : OpenL Studio 5.25.0 / 5.26.0 à avant 7.0.0 | CVE : CVE-2026-147791 / CVE-2026-147792 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) | Exploitation : PoC public (CVE-2026-147792), aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-110796 - ZITADEL : prise de contrôle de compte non authentifiée via enrôlement de passkey (Login V1/V2)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-110796</link>
+      <guid isPermaLink="false">307728107386d6e7938158e34735b47525e9a9da1a66f64ecc12f4634d6f58a6</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : ZITADEL 3.0.0 à 3.4.13 ; 4.0.0 à 4.16.1 | CVE : CVE-2026-110796 | CVSS : 9.3 (v4.0) | Exploitation : PoC référencé (Sploitus, non vérifié), exploitation non confirmée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-149073 - Shairport Sync : use-after-free non authentifié via SETUP AirPlay 2 répété</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-149073</link>
+      <guid isPermaLink="false">0981d62bb905ff11c1fa034829945f5ea4fe5123ba761eab1e601d2e2f9c24c2</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : Shairport Sync avant 5.8 (avec AirPlay 2) | CVE : CVE-2026-149073 | CVSS : 9.2 (v4.0) | Exploitation : PoC public, aucune exploitation rapportée</description>
+    </item>
+    <item>
+      <title>CVE-2026-147933 / CVE-2026-147913 / CVE-2026-148045 / CVE-2026-147989 / CVE-2026-147937 / CVE-2026-147970 - MISE À JOUR : Chrome 159, CVE des 6 failles critiques désormais connues</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147933</link>
+      <guid isPermaLink="false">c8e03147ecfe31578b12b0f29ad893a5d43045fe59ab90b7cef313d34dc4f60e</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : Google Chrome &lt; 159.0.8154.58 | CVE : CVE-2026-147933 / CVE-2026-147913 / CVE-2026-148045 / CVE-2026-147989 / CVE-2026-147937 / CVE-2026-147970 | CVSS : non évalué (Critique selon Google) | Exploitation : Aucune exploitation rapportée</description>
+    </item>
+    <item>
+      <title>CVE-2026-149029 - Goat Simulator : évasion du bac à sable des mods Workshop</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-149029</link>
+      <guid isPermaLink="false">528038c0ee2da6ac3d5911b7160fed452c0778cf04d9385c2de0938d35619f68</guid>
+      <pubDate>Thu, 10 Dec 2026 12:06:00 +0100</pubDate>
+      <description>Produit : Goat Simulator (jusqu'au build 1629888) | CVE : CVE-2026-149029 | CVSS : 9.3 | Exploitation : Exploit public (agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-125615 - Movable Type / PowerCMS : injection de commandes OS non authentifiée via mt-wizard.cgi (JVN#73624238, JVN#47533099)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-125615</link>
+      <guid isPermaLink="false">7e744fea2a39e79cc925fd6adfe318bcb7835a07bfb6aa158e629d31c0e73b0b</guid>
+      <pubDate>Thu, 10 Dec 2026 11:09:00 +0100</pubDate>
+      <description>Produit : Six Apart Movable Type (3.3 et ultérieures ; corrigé en 9.3.2 / 9.0.12 / 8.8.8) ; PowerCMS 7.2, 6.84, 5.44 et antérieures | CVE : CVE-2026-125615 | CVSS : 9.8 (v3) / 9.3 (v4.0) | Exploitation : Exploitation active (Six Apart), PoC public référencé, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-145755 - Shibboleth SP / OpenSAML C++ : contournement d'authentification via l'endpoint ECP (sessions forgées)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145755</link>
+      <guid isPermaLink="false">0d3c7ad87dfcb39f73a873e6de9703990afe261f3914e5c7a4319d73a88467ff</guid>
+      <pubDate>Thu, 10 Dec 2026 11:09:00 +0100</pubDate>
+      <description>Produit : Shibboleth Service Provider ; OpenSAML C++ &lt; 3.3.2 (Windows : SP 3.6.1) | CVE : CVE-2026-145755 | CVSS : 9.1 (v4.0) ; Critique selon Shibboleth | Exploitation : Aucune exploitation connue, non KEV, correctif disponible</description>
+    </item>
+    <item>
+      <title>gVisor : chaîne de quatre failles d'évasion de conteneur vers root sur l'hôte (Xint)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">4680604cb3ad5e9a89d89e975e5f065ca2c00216e1aa737ae3ce5393035e13f0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:09:00 +0100</pubDate>
+      <description>Produit : Google gVisor release-20261019.0 à 20261109.0 (chaîne bloquée dès 20261130.0 ; contournement DirectFS encore à l'étude) | CVE : non attribuée | CVSS : non évalué | Exploitation : Chaîne publiée le 2026-12-08, aucune attaque rapportée, non KEV (confirmation chercheur + presse)</description>
+    </item>
+    <item>
+      <title>CVE-2026-148959 - Drupal BankID : contournement d'authentification, connexion sous n'importe quel compte (SA-CONTRIB-2026-0386)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-148959</link>
+      <guid isPermaLink="false">8f4a27de0828907890a8168845cf6f205ae940140e2cfed565799e92f06e454c</guid>
+      <pubDate>Thu, 10 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Module Drupal BankID &lt; 1.0.15 | CVE : CVE-2026-148959 | CVSS : non évalué (Critique 18/25 selon Drupal) | Exploitation : Aucune exploitation connue, non KEV, correctif 1.0.15</description>
+    </item>
+    <item>
+      <title>CVE-2026-148966 à CVE-2026-148971 - Drupal Webform : RCE, XSS anonyme, traversée de chemin, SSTI, contournement d'accès (SA-CONTRIB-2026-0393 à 0398)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-148966</link>
+      <guid isPermaLink="false">039231d5745447c8a49fa0452f32a9cc70b2c8c21645d52ba954f36ec6e855ea</guid>
+      <pubDate>Thu, 10 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Module Drupal Webform (avant 6.2.13 ; 6.3.x avant 6.3.2) | CVE : CVE-2026-148966 à CVE-2026-148971 | CVSS : non évalué (Critique, jusqu'à 18/25 selon Drupal) | Exploitation : Aucune exploitation connue, non KEV, correctifs 6.2.13 / 6.3.2</description>
+    </item>
+    <item>
+      <title>CVE-2026-148958 / CVE-2026-148960 / CVE-2026-148961 / CVE-2026-148962 / CVE-2026-148963 - Drupal modules contrib : injection d'objets PHP et contournements d'accès (Persistent Visitor Parameters, Spambot, Keycloak User Sync, Augmentor AI ; SA-CONTRIB-2026-0385, 0387 à 0390)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-148958</link>
+      <guid isPermaLink="false">a39b421fb505d88cc507b33e1ac4d9d9dad7ca8a090658ce08bd8e347560c924</guid>
+      <pubDate>Thu, 10 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Persistent Visitor Parameters &lt; 2.0.0 ; Spambot &lt; 1.5 ; Keycloak User Sync &lt; 1.0.14 ; Augmentor AI &lt; 1.1.5 et 1.2.x &lt; 1.2.4 | CVE : CVE-2026-148958 / CVE-2026-148960 / CVE-2026-148961 / CVE-2026-148962 / CVE-2026-148963 | CVSS : non évalué (Critique, 15 à 18/25 selon Drupal) | Exploitation : Aucune exploitation connue, non KEV, correctifs disponibles</description>
+    </item>
+    <item>
+      <title>CVE-2026-143942 / CVE-2026-143943 - Node.js : usurpation d'identité par certificat client TLS (drapeau authorized non réinitialisé) et vérification d'identité IPv6</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-143942</link>
+      <guid isPermaLink="false">81d7c4523fe43fb2f30851f9153d3255610c589206e7b9c7113e5af830b90afb</guid>
+      <pubDate>Thu, 10 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Node.js 22.x, 24.x, 26.x (corrigé en 22.24.0 / 24.24.0 / 26.15.0) | CVE : CVE-2026-143942 / CVE-2026-143943 | CVSS : non précisé (High selon Node.js) | Exploitation : Aucune exploitation connue, non KEV, correctif disponible</description>
+    </item>
+    <item>
+      <title>CVE-2026-137827 / CVE-2026-130807 / CVE-2026-121991 - Apache HTTP Server mod_http2 : corruption de tas via résolutions DNS inverses, RCE possible (+ CVE mod_ssl 130807 / 121991)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-137827</link>
+      <guid isPermaLink="false">64d3df0242ba14ca10b99bb0176991ca2153b6d705a1bd0b57c06cfdc7cbb278</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : Apache httpd 2.4.17 à 2.4.71 (corrigé en 2.4.72) | CVE : CVE-2026-137827 / CVE-2026-130807 / CVE-2026-121991 | CVSS : non précisé (Critique selon Apache ; les deux autres Important) | Exploitation : Aucune exploitation rapportée, non KEV, correctif 2.4.72</description>
+    </item>
+    <item>
+      <title>CVE-2026-133569 / CVE-2026-133557 - Unbound DNS-over-QUIC : deux corruptions mémoire, exécution de code possible</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133569</link>
+      <guid isPermaLink="false">4dd00dd7c8dcd24a939f713cece6bb8c31d742b192d2d5c4aadfb59966258851</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : NLnet Labs Unbound 1.22.0 à 1.26.2 avec DoQ activé (corrigé en 1.26.3) | CVE : CVE-2026-133569 / CVE-2026-133557 | CVSS : 9.3 (CVE-2026-133569, presse) ; Critique | Exploitation : Aucune exploitation connue, non KEV, correctif 1.26.3</description>
+    </item>
+    <item>
+      <title>CVE-2026-136463 à CVE-2026-136470 - HP Advance : authentification manquante et traversée de chemin, RCE (HPSBPI04175)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-136463</link>
+      <guid isPermaLink="false">a8f234038b0fef56b02c32dd478313f5cffde5600eaae00164866bca098239ef</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : HP Advance AC Prints &amp; Scan et Gateway &lt; V1R4.0.28 ; Output Central &lt; V1R4.0.31 | CVE : CVE-2026-136463 à CVE-2026-136470 | CVSS : 9.3 (v4.0) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation presse uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-121879 / CVE-2026-63350 / CVE-2026-63353 / CVE-2026-63354 - Siemens décembre 2026 : SICAM FCM Configurator (traversée de chemin) + serveur web SIMATIC S7 (script via fichier de trace)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-121879</link>
+      <guid isPermaLink="false">61d0bee571f74ffd7ac88d8b2106de582571a98bda424ab5c60411e8e74b6ee8</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : SICAM FCM Configurator (toutes versions, sans correctif) ; SIMATIC S7-1500, S7-1200 G2, ET 200SP | CVE : CVE-2026-121879 / CVE-2026-63350 / CVE-2026-63353 / CVE-2026-63354 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) ; 9.6 (S7) | Exploitation : Aucune exploitation connue, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-24224 - NVIDIA CUDA-Quantum : injection de commandes OS non authentifiée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-24224</link>
+      <guid isPermaLink="false">00591394ccf7082f13f19e2b5d072268c3627c4d4a9eebb33fe2781e47883026</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : NVIDIA CUDA-Quantum jusqu'à 0.14.2 | CVE : CVE-2026-24224 | CVSS : 9.8 | Exploitation : Aucune exploitation confirmée (confirmation presse uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-120505 / CVE-2026-120506 - orjson : dépassements de tas à la sérialisation, RCE potentielle (CERT/CC VU#691395)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-120505</link>
+      <guid isPermaLink="false">1c1730641f8890339e01a5fefeb9d6879bfb7755023961cc3ff10d2cd78ff6db</guid>
+      <pubDate>Thu, 10 Dec 2026 09:06:00 +0100</pubDate>
+      <description>Produit : Bibliothèque Python orjson 3.11.9, 3.12.0, 3.13.0 | CVE : CVE-2026-120505 / CVE-2026-120506 | CVSS : non évalué | Exploitation : Aucune exploitation connue, pas de PoC public, aucun correctif officiel</description>
+    </item>
+    <item>
+      <title>CVE-2026-0342 - PAN-OS SAML : vérification de signature incorrecte (redémarrage en maintenance / requêtes internes)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-0342</link>
+      <guid isPermaLink="false">22cf890f084768f7584a2cf6fa3a59d1360c4394692e8bd26dd50c0fa20f478f</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Palo Alto PAN-OS, Panorama, Prisma Access (profil SAML actif) | CVE : CVE-2026-0342 | CVSS : 8.3 (v4.0) | Exploitation : Tentatives d'exploitation observées (Palo Alto), non KEV</description>
+    </item>
+    <item>
+      <title>Plugins WordPress Kubio, Colibri et autres : XSS via flux de notifications empoisonnés (comptes admin cachés)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">dd6aeab2bd627f0b33c58a1a99b99ea8329caa336a762064a972bfe64fcd4810</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Kubio, Colibri, Mesmerize/One Page Express/Materialis Companion, SiteLeads, iConvert (WordPress) | CVE : non attribuée | CVSS : non évalué | Exploitation : Exploitation active (presse uniquement), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-146998 / CVE-2026-146996 / CVE-2026-147170 - MISP 2.5.54 : dépassement de tampon simdjson_plus et injection SQL</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-146998</link>
+      <guid isPermaLink="false">12d59124da930c5614c7512158ea3096858690fb2d530dcef3cc70128d9b91ad</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : MISP avant 2.5.54 | CVE : CVE-2026-146998 / CVE-2026-146996 / CVE-2026-147170 | CVSS : 10.0 / 9.4 / 9.4 (v4.0) | Exploitation : Aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-136806 / CVE-2026-136807 / CVE-2026-136808 / CVE-2026-136773 / CVE-2026-136774 / CVE-2026-136809 - Arista DMF / CloudVision Portal : avis critiques 232, 233 et 235</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-136806</link>
+      <guid isPermaLink="false">8952b31b77d6d2f7306948a71c896f71ad0516d68a2ddae21e5d5840ef0290dd</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Arista DANZ Monitoring Fabric, CloudVision Portal on-prem | CVE : CVE-2026-136806 / CVE-2026-136807 / CVE-2026-136808 / CVE-2026-136773 / CVE-2026-136774 / CVE-2026-136809 | CVSS : 9.9 / 9.3 / 9.0 | Exploitation : Exploitation non précisée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-141501 / CVE-2026-141500 - Adobe Experience Manager : injection de code et XXE (APSB26-236)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141501</link>
+      <guid isPermaLink="false">72e85b9ad912b005d44d9e06a31a0efdc1451e61405cda22cd2b6fa3da935e2e</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : AEM Cloud Service, 6.5, 6.5 LTS | CVE : CVE-2026-141501 / CVE-2026-141500 | CVSS : 9.9 / 9.0 | Exploitation : Aucune exploitation connue (Adobe), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-59313 / CVE-2026-47890 / CVE-2026-65637 / CVE-2026-76183 / CVE-2026-92414 / CVE-2026-110879 (+ autres) - Atlassian bulletin du 9 décembre : dépendances critiques (Confluence, Bitbucket, Bamboo)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-59313</link>
+      <guid isPermaLink="false">189e0d9909d3312c4627a399e4602bd0334c6abcf76e71e82a86bab3436b4cb4</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Atlassian Confluence, Bitbucket, Bamboo Data Center/Server | CVE : CVE-2026-59313 / CVE-2026-47890 / CVE-2026-65637 / CVE-2026-76183 / CVE-2026-92414 / CVE-2026-110879 (+ autres) | CVSS : jusqu'à 9.8 | Exploitation : Exploitation non précisée</description>
+    </item>
+    <item>
+      <title>CVE-2026-124275 / CVE-2026-126533 - Kubernetes : RCE kube-apiserver (data race JSONPath) et vol du jeton du garbage collector</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-124275</link>
+      <guid isPermaLink="false">68288d17e012650b20fe2dd30f58940410eb225259da89d710058e063dcb2300</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Kubernetes kube-apiserver, kube-controller-manager, client-go | CVE : CVE-2026-124275 / CVE-2026-126533 | CVSS : 8.0 / 8.8 | Exploitation : Aucune exploitation confirmée, pas de PoC public</description>
+    </item>
+    <item>
+      <title>CVE-2026-141373 - OpenShift OLM catalog-operator : fuite de jeton via owner reference</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141373</link>
+      <guid isPermaLink="false">057d3b28c6aa9c09bb466e4179ca2a39a363ba6b9e5ca0b6f549d33d0a539d04</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Red Hat OpenShift Container Platform 4 | CVE : CVE-2026-141373 | CVSS : 9.9 | Exploitation : Exploitation non précisée, correctif en attente</description>
+    </item>
+    <item>
+      <title>CVE-2026-129311 / CVE-2026-103934 / CVE-2026-85282 / CVE-2026-85283 - Enclave (@enclave-vm/core) : évasions de bac à sable JavaScript</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-129311</link>
+      <guid isPermaLink="false">d3dca3a15d306862e5d7cdc17e3710e4a637202d6c288c836aa50cc83d899f8e</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : agentfront Enclave avant 2.19.0 | CVE : CVE-2026-129311 / CVE-2026-103934 / CVE-2026-85282 / CVE-2026-85283 | CVSS : 10.0 | Exploitation : Aucune exploitation rapportée (agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-45493 / CVE-2026-44816 / CVE-2026-96240 / CVE-2026-136558 / CVE-2026-145700 / CVE-2026-135332 / CVE-2026-130095 / CVE-2026-130098 / CVE-2026-130134 / CVE-2026-136561 / CVE-2026-132573 - Microsoft Patch Tuesday décembre 2026, complément : Identity Manager, AKS, Intune, Defender, Visio, SharePoint, Exchange</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-45493</link>
+      <guid isPermaLink="false">2447c05815830f2cd28ba169f9a4fb8f7b61b41dd8523bbace6bde8b5e3b72bf</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : Microsoft (produits listés) | CVE : CVE-2026-45493 / CVE-2026-44816 / CVE-2026-96240 / CVE-2026-136558 / CVE-2026-145700 / CVE-2026-135332 / CVE-2026-130095 / CVE-2026-130098 / CVE-2026-130134 / CVE-2026-136561 / CVE-2026-132573 | CVSS : 9.3 à 9.9 | Exploitation : Aucune exploitation rapportée</description>
+    </item>
+    <item>
+      <title>CVE-2026-147017 - MISE À JOUR : MISP, contournement de signature via flux, PoC public</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147017</link>
+      <guid isPermaLink="false">fd3a6d7151d6bdd21ee272223f8b47448c426704f03277c65911c99f9383803b</guid>
+      <pubDate>Thu, 10 Dec 2026 08:07:00 +0100</pubDate>
+      <description>Produit : MISP avant 2.5.54 | CVE : CVE-2026-147017 | CVSS : 9.2 (v4.0) | Exploitation : PoC public (2026-12-08), aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-147577 - FortiManager / FortiAnalyzer : contournement d'authentification GUI, exécution de commandes (FG-IR-26-290)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147577</link>
+      <guid isPermaLink="false">6322750ff7aa78c2c0b9740636864df02c03b48b22cb52fe06034b399d352d6c</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : FortiManager / FortiAnalyzer (et Cloud) 8.0.1-8.0.2 et 7.6.8 | CVE : CVE-2026-147577 | CVSS : 9.6 (Fortinet) / 9.8 | Exploitation : Exploitation active (Fortinet), KEV non confirmé, correctifs 8.0.3 / 7.6.9</description>
+    </item>
+    <item>
+      <title>CVE-2026-131530 - Cisco Secure Email Gateway : injection de code via en-têtes d'e-mail, root (cisco-sa-esa-code-inj-8zUTerfW)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-131530</link>
+      <guid isPermaLink="false">91162e6ea29cfe5247c92f50e13ece36559d8559d92e903a30d239ab26238706</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : Cisco Secure Email Gateway, moteur Anti-Spam &lt; 3.13.3-118 | CVE : CVE-2026-131530 | CVSS : 6.5 (gravité Critique selon Cisco) | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-12)</description>
+    </item>
+    <item>
+      <title>CVE-2026-145717 - F5 BIG-IP APM : RCE non authentifiée avec profil VDI (K000163963)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145717</link>
+      <guid isPermaLink="false">46357afafe9d4c64945133ffbbfa5e3143dadf31a4e876f9520d7762488d09e8</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : F5 BIG-IP APM 17.1.x, 17.5.x, 21.1.0 (profil VDI) | CVE : CVE-2026-145717 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-12)</description>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - MISE À JOUR : NemesIIS, ajout au CISA KEV</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
+      <guid isPermaLink="false">0b5c0f7731f6b8d6321b778c7dcff6c7931d79078a8ae1c9abff72a6fc36e767</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : .NET Framework (ASP.NET sous IIS) | CVE : CVE-2026-142748 | CVSS : 9.8 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-12)</description>
+    </item>
+    <item>
+      <title>CVE-2026-130526 / CVE-2026-138008 / CVE-2026-136785 / CVE-2026-136790 - Adobe ColdFusion : XXE menant à une exécution de code et autres failles critiques (APSB26-192)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-130526</link>
+      <guid isPermaLink="false">7b5a48ce0bcff808221445e61094a944805820c4e4585acc1f30b00f6d4035da</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : Adobe ColdFusion 2025.14 et antérieures ; 2023.26 et antérieures | CVE : CVE-2026-130526 / CVE-2026-138008 / CVE-2026-136785 / CVE-2026-136790 | CVSS : 10.0 / 9.3 / 9.0 / 9.0 | Exploitation : Aucune exploitation connue (Adobe), correctifs 2025.15 / 2023.27</description>
+    </item>
+    <item>
+      <title>CVE-2026-142383 / CVE-2026-149137 / CVE-2026-149136 / CVE-2026-149138 - Fortinet décembre 2026 : FortiWeb (contournement de connexion), FortiManager/FortiAnalyzer, FortiAuthenticator</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142383</link>
+      <guid isPermaLink="false">7b06edf0f5cee2a965d40df9dfa64a1256c46bb1fdab0f7cf3f0c646ff59f6b8</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : FortiWeb 7.2.12 à 8.0.5 ; FortiManager/FortiAnalyzer 7.2 à 8.0.1 ; FortiAuthenticator 6.6.0 à 8.0.4 | CVE : CVE-2026-142383 / CVE-2026-149137 / CVE-2026-149136 / CVE-2026-149138 | CVSS : 9.8 / 9.8 / 9.1 / 9.1 | Exploitation : Aucune exploitation confirmée, non KEV</description>
+    </item>
+    <item>
+      <title>Chrome 159 : 6 failles mémoire critiques (ANGLE, Dawn, WebAudio, ShapeDetection)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">7c54ea9e9d9e30ccb7af7eaa6c12f5673e76a36a5e298329baeb82f6584eac0d</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : Google Chrome &lt; 159.0.8154.58 | CVE : non précisé | CVSS : non évalué (Critique selon Google) | Exploitation : Aucune exploitation rapportée</description>
+    </item>
+    <item>
+      <title>CVE-2026-52910 - Noyau Linux : situation de concurrence BPF reuseport, élévation de privilèges locale</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-52910</link>
+      <guid isPermaLink="false">6e9ed621797b9fe4d53e7c8296d3e04e1fa5dd61d6389eb3fcf16673b8344ca5</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : Linux kernel 4.5 à 7.1-rc2 | CVE : CVE-2026-52910 | CVSS : 7.8 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-12)</description>
+    </item>
+    <item>
+      <title>CVE-2026-144435 - F5 AI Guardrails / Red Team : SSRF</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-144435</link>
+      <guid isPermaLink="false">7e0c3d14d3b9110e774d2e3f7dec85e1ea7771a4dd376671fb8e3a0999e691ab</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : F5 AI Guardrails / Red Team 10.102.0.7 à avant 10.160.5.1 | CVE : CVE-2026-144435 | CVSS : 6.5 (v3.1) / 8.5 (v4.0) | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-23)</description>
+    </item>
+    <item>
+      <title>CVE-2026-23871 - WhatsApp Android : validation incorrecte, fuite d'adresse IP</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-23871</link>
+      <guid isPermaLink="false">08c67844bb456f871c188272a97480c8c2df4d6352c294156f571141270a7ec7</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:00 +0100</pubDate>
+      <description>Produit : WhatsApp et WhatsApp Business Android &lt; 2.26.17.4 | CVE : CVE-2026-23871 | CVSS : 3.5 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-09, échéance 2026-12-23)</description>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - MISE À JOUR : NemesIIS, RCE pré-authentification ASP.NET/IIS, exploitation active confirmée (Huntress, NCSC UK)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
+      <guid isPermaLink="false">e9c76adb5ad699c504bb50df8196e0773ae76de761765dda1beeb359e90d3a40</guid>
+      <pubDate>Wed, 09 Dec 2026 20:05:00 +0100</pubDate>
+      <description>Produit : .NET Framework 3.5 et 4.6.2 à 4.8.1 (ASP.NET classique System.Web sous IIS) ; Windows Server 2012/2012 R2 sans correctif | CVE : CVE-2026-142748 | CVSS : 9.8 | Exploitation : Exploitation active confirmée (Huntress : plus de 530 serveurs IIS, post-exploitation NukeRAT/mineurs ; alerte NCSC UK du 2026-12-09), PoC public, KEV non confirmé, correctifs du 2026-12-08</description>
+    </item>
+    <item>
+      <title>CVE-2026-141380 - Netkit telnetd (patch Debian USERVAR) : injection d'environnement pré-authentification menant à une RCE root / contournement de login</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141380</link>
+      <guid isPermaLink="false">f5fe620ce0feeeaf8485ff11e61896e99ccd0dad63d93d65cbd4934d75818c6d</guid>
+      <pubDate>Wed, 09 Dec 2026 19:05:00 +0100</pubDate>
+      <description>Produit : netkit telnetd 0.17 avec le patch Debian 124-support_uservar.diff (Debian telnetd/telnetd-ssl, Ubuntu, Kali, Gentoo netkit-telnetd) | CVE : CVE-2026-141380 | CVSS : 9.8 (CVSS 3.1, score du chercheur, non confirmé par un CNA) | Exploitation : Aucune exploitation confirmée, pas de PoC public, non KEV, correctif non publié (mitigation : désactiver telnetd / bloquer le port 23)</description>
+    </item>
+    <item>
+      <title>CVE-2026-126124 - MISE À JOUR : Ivanti ITSM, tentative d'exploitation observée (honeypot Previdian) après divulgation</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-126124</link>
+      <guid isPermaLink="false">a36522461eec198758840bbf5d5d30eb3aa24c5a1413d511324db31b5cc21bc9</guid>
+      <pubDate>Wed, 09 Dec 2026 17:10:00 +0100</pubDate>
+      <description>Produit : Ivanti ITSM on-premise 2025.3, 2025.4, 2026.1, 2026.2 (Nov 2026 Security Patch) ; ITSM 2026.3.1.3 | CVE : CVE-2026-126124 | CVSS : 10.0 | Exploitation : Tentative d'exploitation observée (Previdian, 2026-12-09, PowerShell), non classée exploitation active, Ivanti sans preuve, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-124286 - Erlang/OTP : client TLS 1.2 acceptant des serveurs non authentifiés (interception AitM)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-124286</link>
+      <guid isPermaLink="false">36db9e65a976c94cba10bdba5d42adcb05602e60c348469214579c0a75d0c4b7</guid>
+      <pubDate>Wed, 09 Dec 2026 17:10:00 +0100</pubDate>
+      <description>Produit : Erlang/OTP &gt;= 17.0 (ssl &gt;= 5.3.4), corrigé en OTP 29.0.3 / 28.5.0.9 / 27.3.4.14 | CVE : CVE-2026-124286 | CVSS : 9.1 | Exploitation : Aucune exploitation rapportée, non KEV (confirmation presse + avis mainteneurs)</description>
+    </item>
+    <item>
+      <title>CVE-2026-125570 - OpenSSH pour Windows : RCE non authentifiée (dépassement de pile)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-125570</link>
+      <guid isPermaLink="false">0c496a7118534677f41b155082317eacf4401a29f366a55a29a823f13250b848</guid>
+      <pubDate>Wed, 09 Dec 2026 13:05:00 +0100</pubDate>
+      <description>Produit : Microsoft OpenSSH pour Windows (Windows Server 2019/2022/2025, Windows 10 1809+ et Windows 11) | CVE : CVE-2026-125570 | CVSS : 9.8 (CVSS 3.1) | Exploitation : Aucune exploitation rapportée, non divulguée publiquement, non KEV, correctif du 2026-12-08</description>
+    </item>
+    <item>
+      <title>CVE-2026-135352 - Windows QUIC : RCE (Patch Tuesday décembre 2026)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-135352</link>
+      <guid isPermaLink="false">0318623862ab692f7eccafac401e6e565080bd72df82b185e2e2ff1dc58dd175</guid>
+      <pubDate>Wed, 09 Dec 2026 13:05:00 +0100</pubDate>
+      <description>Produit : Microsoft Windows (composant QUIC ; versions non précisées) | CVE : CVE-2026-135352 | CVSS : 9.8 | Exploitation : Aucune exploitation rapportée, non KEV (confirmation presse/ZDI uniquement), correctif du 2026-12-08</description>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - MISE À JOUR : NemesIIS, RCE pré-authentification ASP.NET/IIS (alias non officiel, Searchlight Cyber), désormais signalée comme exploitée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
+      <guid isPermaLink="false">a5e31a07cc64ec0440a98b3c5565692589d690488f27801ec8cddd1d6fc282ea</guid>
+      <pubDate>Wed, 09 Dec 2026 12:20:00 +0100</pubDate>
+      <description>Produit : .NET Framework 3.5 et 4.6.2 à 4.8.1 (ASP.NET classique System.Web sous IIS) ; Windows Server 2012/2012 R2 sans correctif | CVE : CVE-2026-142748 | CVSS : 9.8 | Exploitation : PoC public et exploitation observée (GreyNoise, selon SOCRadar uniquement, non corroborée), non KEV, correctifs du 2026-12-08</description>
+    </item>
+    <item>
+      <title>CVE-2026-145705 - IIS2Bleed : fuite mémoire HTTP.sys (HTTP/2-HTTP/3) chaînée en RCE non authentifiée sur IIS via machineKey</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145705</link>
+      <guid isPermaLink="false">3da4cb4db6023000f2e980b4002fa535fcfecd9486f0e9e6ffc531d8f397e540</guid>
+      <pubDate>Wed, 09 Dec 2026 10:35:00 +0100</pubDate>
+      <description>Produit : Windows HTTP.sys / Microsoft IIS (correctif du 2026-12-08) | CVE : CVE-2026-145705 | CVSS : 7.5 (Microsoft, fuite) ; chaîne complète jugée critique (9.8) par les chercheurs | Exploitation : Aucune exploitation rapportée, PoC non publié (chaîne démontrée en laboratoire par HWG Sababa et Equixly), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-126124 - Ivanti ITSM : désérialisation non fiable, RCE non authentifiée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-126124</link>
+      <guid isPermaLink="false">103aa3bed33790fe1c3d7af9402bbd9d4c31da36957326ce3fef7af013df0544</guid>
+      <pubDate>Wed, 09 Dec 2026 10:35:00 +0100</pubDate>
+      <description>Produit : Ivanti ITSM on-premise 2025.3, 2025.4, 2026.1, 2026.2 (Nov 2026 Security Patch) | CVE : CVE-2026-126124 | CVSS : 10.0 | Exploitation : Aucune exploitation connue (Ivanti), non KEV, correctif disponible</description>
+    </item>
+    <item>
+      <title>CVE-2026-141275 / CVE-2026-142393 - Ivanti Virtual Traffic Manager : contournement d'authentification admin + exécution de commandes (CVE-2026-142393)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-141275</link>
+      <guid isPermaLink="false">4437eb6d8f478ccfe873ce0a0366d9c0ddb24226d9ebc5e547028ff515c5c3ff</guid>
+      <pubDate>Wed, 09 Dec 2026 10:35:00 +0100</pubDate>
+      <description>Produit : Ivanti Virtual Traffic Manager 22.9R6 et antérieures (corrigé en 22.9R7) | CVE : CVE-2026-141275 / CVE-2026-142393 | CVSS : 9.8 / non précisé | Exploitation : Aucune exploitation connue, non KEV (confirmation presse uniquement), correctif 22.9R7</description>
+    </item>
+    <item>
+      <title>CVE-2026-142511 / CVE-2026-129093 / CVE-2026-93887 / CVE-2026-133164 / CVE-2026-129183 - WatchGuard Fireware / System Manager : failles VPN IKEv2 pré-auth (RCE) et accès non authentifié à la gestion (46 CVE, bulletin de décembre)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-142511</link>
+      <guid isPermaLink="false">7933892f4522d2c8116452c767865f1d92c7af7029e5c85e52568cf7bcd58c89</guid>
+      <pubDate>Wed, 09 Dec 2026 10:35:00 +0100</pubDate>
+      <description>Produit : WatchGuard Fireware 2025.1 à avant 2026.5 et 12.0 à avant 12.12.5 ; WatchGuard System Manager 12.0 à avant 2026.5 | CVE : CVE-2026-142511 / CVE-2026-129093 / CVE-2026-93887 / CVE-2026-133164 / CVE-2026-129183 | CVSS : 9.9 / 9.3 / 9.3 / 9.3 / 9.5 | Exploitation : Aucune exploitation rapportée, non KEV (confirmation presse uniquement), correctifs 2026.5 / 12.12.5 (T15/T35 : 12.5.23)</description>
+    </item>
+    <item>
+      <title>CVE-2026-140900 - HCL Commerce : faille critique distante sans authentification (déni de service, fuite de données personnelles, actions admin non autorisées), avis HCL KB0135783</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-140900</link>
+      <guid isPermaLink="false">aad4eeb7d522af4dc9f35984a42281c14ceafb5b93446ec9c0940cb8501f490c</guid>
+      <pubDate>Wed, 09 Dec 2026 08:05:00 +0100</pubDate>
+      <description>Produit : HCL Commerce 8.0 à 8.0.4.30 | CVE : CVE-2026-140900 | CVSS : 9.8 (CVSS 3.1) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>Apereo CAS : injection SpEL non authentifiée (RCE) via la résolution de thème</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">545a251866d76a9f081d1d16a69552916b94b39e727b835e58560a6c5bd59fa7</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0100</pubDate>
+      <description>Produit : Apereo CAS (corrigé en 7.3.8.3, avis Apereo du 2026-09-08) | CVE : non attribuée | CVSS : non évalué | Exploitation : Exploitation active (CrowdStrike, 4-9 oct. 2026, 3 intrusions), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-145737 - Solace PubSub+ : dépassement de pile dans l'analyseur SMF XA, RCE non authentifiée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145737</link>
+      <guid isPermaLink="false">ab55d47caebbe6485186674b824f7a95169f844ee9860fd502d28760a7ebd5b8</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0100</pubDate>
+      <description>Produit : Solace PubSub+ (9.4.0.78 à avant 10.8.1.638 ; 10.9 à avant 10.25.0.435 ; 10.26 avant 10.26.0.9280 ; 10.26.11 avant 10.26.11.15216) | CVE : CVE-2026-145737 | CVSS : 9.9 (CVSS 4.0) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-97388 - Sylius PayPalPlugin : SSRF via webhook de remboursement non authentifié, fuite du jeton OAuth PayPal</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-97388</link>
+      <guid isPermaLink="false">e5983131d9455b6f90ed97255f5bee683c014361b9e78956a53897f27794b4d3</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0100</pubDate>
+      <description>Produit : Sylius PayPalPlugin avant 1.7.9 ; 2.0.0 à 2.0.10 (corrigé en 1.7.9 / 2.0.11) | CVE : CVE-2026-97388 | CVSS : 10.0 (CVSS 3.1) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-130196 / CVE-2026-136562 / CVE-2026-118158 / CVE-2026-132575 / CVE-2026-142748 / CVE-2026-132566 / CVE-2026-135353 - Microsoft Patch Tuesday décembre 2026 : RCE critiques SharePoint (sans authentification), Exchange (zéro-clic), .NET Framework, Kerberos, OLE</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-130196</link>
+      <guid isPermaLink="false">c28e2028b06437a4bb2a1f9a8a8385b5215bebe4abf5627611eda58ab819d54e</guid>
+      <pubDate>Tue, 08 Dec 2026 20:05:00 +0100</pubDate>
+      <description>Produit : Microsoft SharePoint Server, Exchange Server, .NET Framework, Windows (Kerberos, OLE) | CVE : CVE-2026-130196 / CVE-2026-136562 / CVE-2026-118158 / CVE-2026-132575 / CVE-2026-142748 / CVE-2026-132566 / CVE-2026-135353 | CVSS : 9.8 (chacune) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement), correctifs de décembre disponibles</description>
+    </item>
+    <item>
+      <title>CVE-2026-133300 - Azure Center for SAP Solutions : autorisation incorrecte, RCE sans authentification (service cloud)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133300</link>
+      <guid isPermaLink="false">5bc1fe50365f5a0a698982aa5cd2e404c01d43252d567cac81816713d9c10b6b</guid>
+      <pubDate>Tue, 08 Dec 2026 20:05:00 +0100</pubDate>
+      <description>Produit : Microsoft Azure Center for SAP Solutions | CVE : CVE-2026-133300 | CVSS : 10.0 (CVSS 3.1) | Exploitation : Aucune exploitation confirmée, non KEV (confirmation agrégateur uniquement), correctif côté service à vérifier (sources divergentes)</description>
+    </item>
+    <item>
+      <title>CVE-2026-120164 / CVE-2026-109795 / CVE-2026-40477 / CVE-2026-40478 / CVE-2026-41901 (+ CVE-2026-91403) - MISE À JOUR : SAP Patch Day décembre 2026, failles critiques supplémentaires (Kyma Runtime API Gateway : contournement d'autorisation ; S4CRM : autorisation manquante ; SEEBURGER BIS/GTS : injection de template)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-120164</link>
+      <guid isPermaLink="false">b0df5bce221afd2e9d002f9219ceacc64a298f54906a1b8fdfe37341b21faf69</guid>
+      <pubDate>Tue, 08 Dec 2026 19:15:00 +0100</pubDate>
+      <description>Produit : SAP BTP Kyma Runtime ≤ 3.12.1 (corrigé 3.12.2) ; S4CRM 204-206 / S4CEXT 107-109 / BBPCRM 713-714 ; SEEBURGER BIS avec SAP GTS (SEEBISGTS 6.7) | CVE : CVE-2026-120164 / CVE-2026-109795 / CVE-2026-40477 / CVE-2026-40478 / CVE-2026-41901 (+ CVE-2026-91403) | CVSS : 10.0 / 9.9 / 9.8 / 9.8 / 9.8 (+ 9.1) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation presse uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-133354 - OpenShift OLM (OLMv0) : élévation de privilèges d'un utilisateur de namespace vers cluster-admin via agrégation de rôles</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133354</link>
+      <guid isPermaLink="false">d3ae90bd4fe675e3fe11d5f339171d33eae3e3165f81a9cef649aa177ffbaca0</guid>
+      <pubDate>Tue, 08 Dec 2026 19:15:00 +0100</pubDate>
+      <description>Produit : Red Hat OpenShift Container Platform (OLM ; versions non précisées) | CVE : CVE-2026-133354 | CVSS : 9.9 (CVSS 3.1, Red Hat) | Exploitation : Aucune exploitation rapportée, non KEV, pas de correctif (contournement OLMConfig)</description>
+    </item>
+    <item>
+      <title>CVE-2026-147017 - MISP : contournement de validation de signature des événements protégés via flux</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-147017</link>
+      <guid isPermaLink="false">a51c3c254185434d39f25b3a2ea8be3f41a8655e80249aeb2f23b9d2a0eb2024</guid>
+      <pubDate>Tue, 08 Dec 2026 19:15:00 +0100</pubDate>
+      <description>Produit : MISP avant 2.5.54 | CVE : CVE-2026-147017 | CVSS : 9.2 (CVSS 4.0) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement), correctif 2.5.54</description>
+    </item>
+    <item>
+      <title>CVE-2026-124048 - WhatsUp Gold : désérialisation non sécurisée non authentifiée dans le service de sauvegarde, RCE</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-124048</link>
+      <guid isPermaLink="false">28beb13b79226c50952cb894597a3482a3afb80c20edecdc9c3899c3bff4fdaa</guid>
+      <pubDate>Tue, 08 Dec 2026 17:15:00 +0100</pubDate>
+      <description>Produit : Progress WhatsUp Gold avant 26.1.0 | CVE : CVE-2026-124048 | CVSS : 9.8 (CVSS 3.1) | Exploitation : Exploitation non précisée, non KEV (confirmation agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-120171 / CVE-2026-120166 / CVE-2026-120172 / CVE-2026-120161 - SAP Patch Day décembre 2026 : 4 failles critiques (Commerce Cloud yForms, Cloud SDK for JavaScript OpenAPI Generator, HANA, Web Dispatcher EPP)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-120171</link>
+      <guid isPermaLink="false">f43d2fb2a9d64a2f2428158e3bca11df1a185718f36b3932d904c867c6838d49</guid>
+      <pubDate>Tue, 08 Dec 2026 13:20:00 +0100</pubDate>
+      <description>Produit : SAP Commerce Cloud (yForms) ; SAP Cloud SDK for JavaScript &lt; 4.9.2 ; SAP HANA ; SAP Web Dispatcher (config EPP) | CVE : CVE-2026-120171 / CVE-2026-120166 / CVE-2026-120172 / CVE-2026-120161 | CVSS : 10.0 / non précisé (critique) / 9.1 / 9.0 | Exploitation : Aucune exploitation rapportée, pas de PoC public, non KEV (confirmation agrégateur uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-145693 - MISE À JOUR : Exchange Server OWA, XSS zero-day désormais au CISA KEV</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145693</link>
+      <guid isPermaLink="false">0f98576185eb4be00ff73dadf1e55285b51e678361cbd1addaf23484e06c6b84</guid>
+      <pubDate>Tue, 08 Dec 2026 09:15:00 +0100</pubDate>
+      <description>Produit : Microsoft Exchange Server Subscription Edition (tous niveaux de mise à jour) | CVE : CVE-2026-145693 | CVSS : 9.3 (presse, barème non précisé) | Exploitation : Exploitation active (Microsoft), CISA KEV (ajout 2026-12-07, échéance 2026-12-10), mitigation EM Service/EOMT, correctif définitif non publié</description>
+    </item>
+    <item>
+      <title>CVE-2026-109865 - Hitachi JP1/Integrated Management : CSRF critique (hitachi-sec-2026-1108)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-109865</link>
+      <guid isPermaLink="false">af6866bd186f62248d1241c8831fbee286d51ea554efb7e2557e725f89168548</guid>
+      <pubDate>Tue, 08 Dec 2026 08:25:00 +0100</pubDate>
+      <description>Produit : Hitachi JP1/Integrated Management 3 - Manager 13-00 à avant 13-50-32 ; JP1/Integrated Management 2 - Manager 12-00 à avant 12-50-71 | CVE : CVE-2026-109865 | CVSS : 9.3 (CVSS 3.1) | Exploitation : Aucune exploitation rapportée, non KEV (confirmation agrégateur uniquement), correctifs 13-50-32 / 12-50-71</description>
+    </item>
+    <item>
+      <title>CVE-2026-144700 - Octopus Deploy : SSRF non authentifiée via ValidateCredentials (ZDI-26-1197)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-144700</link>
+      <guid isPermaLink="false">e01e79c9ac30f5c94da9e159b2b51eeb948e233360ce4e8c2be7c310d1a9018a</guid>
+      <pubDate>Tue, 08 Dec 2026 07:20:00 +0100</pubDate>
+      <description>Produit : Octopus Deploy (versions non précisées, correctif éditeur SA2026-31) | CVE : CVE-2026-144700 | CVSS : 9.3 (CVSS 3.0, ZDI) | Exploitation : Aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>Telegram : RCE via lecture d'un message vocal piégé (bug FFmpeg selon Durov)</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">f498b6acdd67e1f54c1b69dbd8dbecba7e55598613674fc15d9d8584b80ac989</guid>
+      <pubDate>Tue, 08 Dec 2026 07:20:00 +0100</pubDate>
+      <description>Produit : Telegram (iOS, Android, desktop, versions antérieures au correctif) | CVE : non attribuée | CVSS : non évalué | Exploitation : Démo de laboratoire (macOS), aucune exploitation rapportée, PoC non publié, non KEV (confirmation presse + chercheur)</description>
+    </item>
+    <item>
+      <title>CVE-2026-125812 - WP Rocket : écriture et exécution de code PHP non authentifiée (plugin WordPress)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-125812</link>
+      <guid isPermaLink="false">9560b9b59fda90c319dfb556893ff592c60705aac8159bb2ad527bd15dbdf6d1</guid>
+      <pubDate>Mon, 07 Dec 2026 19:25:00 +0100</pubDate>
+      <description>Produit : WP Rocket avant 3.24.2 (options LazyLoad CSS ou Host Fonts Locally activées) | CVE : CVE-2026-125812 | CVSS : 9.8 | Exploitation : Exploitation active (Wordfence, dès 2026-11-25), non KEV (confirmation presse), correctif 3.24.2</description>
+    </item>
+    <item>
+      <title>CVE-2026-61500 - Rejetto HFS : falsification de cookie admin (clé PRNG faible) menant à une RCE</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-61500</link>
+      <guid isPermaLink="false">45b223698ed1a8a10c9f2dbb26fbdd31e664b7fdf8a980860652a464978c1f4b</guid>
+      <pubDate>Mon, 07 Dec 2026 19:25:00 +0100</pubDate>
+      <description>Produit : Rejetto HFS 3.0.0 à 3.2.0 | CVE : CVE-2026-61500 | CVSS : non précisé (9.5 selon un agrégateur) | Exploitation : Exploitation active, CISA KEV (ajout 2026-11-30, échéance 2026-12-03)</description>
+    </item>
+    <item>
+      <title>CVE-2026-125160 - TYPO3 : fuite de chemin d'upload (FileUpload/ImageUpload) exploitable pour XSS</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-125160</link>
+      <guid isPermaLink="false">01776c4f221d98f8457e8ae77abe4938b1b92ff257312a9e745084af403a9607</guid>
+      <pubDate>Mon, 07 Dec 2026 19:25:00 +0100</pubDate>
+      <description>Produit : TYPO3 CMS (corrigé en 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40, 14.3.12) | CVE : CVE-2026-125160 | CVSS : non évalué (sévérité moyenne selon TYPO3 ; 9.5 selon un agrégateur) | Exploitation : Exploitation active, CISA KEV (ajout fin novembre 2026)</description>
+    </item>
+    <item>
+      <title>CVE-2026-125690 - TeamViewer : chaîne de vulnérabilités RCE réseau sans authentification (TV-2026-1017)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-125690</link>
+      <guid isPermaLink="false">5a2fdda586800ffb3be10cc5a9885c2b5742b015dcb992c4a681d5236c75618b</guid>
+      <pubDate>Mon, 07 Dec 2026 14:10:00 +0100</pubDate>
+      <description>Produit : TeamViewer Remote, Tensor, ONE (corrigé en 15.84.7 ; DEX, Frontline, Engage non concernés) | CVE : CVE-2026-125690 | CVSS : 10.0 (CVSS 3.1) | Exploitation : Aucune exploitation connue, détails techniques non publiés, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-145650 - pnpm 12 : traversée de chemin via le Global Virtual Store (écriture de fichiers hors du store, GHSA-jg5c-8mvg-5wph)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145650</link>
+      <guid isPermaLink="false">8c6398e431cee2c2c9a5166c641e2fad55c5a071613ad9a76f85430412de90c9</guid>
+      <pubDate>Mon, 07 Dec 2026 12:20:00 +0100</pubDate>
+      <description>Produit : pnpm 12.0.0 à 12.9.x (corrigé en 12.10.0) | CVE : CVE-2026-145650 | CVSS : 10.0 (CVSS 4.0) | Exploitation : PoC dans l'avis GHSA, aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-129817 - Apache Submarine : contournement d'authentification API, projet retiré (aucun correctif prévu)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-129817</link>
+      <guid isPermaLink="false">a10b709fe4029661f8b9d8cefd38b19b21ee629c818f5f200248a23a19437f9e</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:00 +0100</pubDate>
+      <description>Produit : Apache Submarine (toutes versions, org.apache.submarine:server-core) | CVE : CVE-2026-129817 | CVSS : 9.8 (CVSS 3.1, CISA Vulnrichment) | Exploitation : Aucune exploitation rapportée, non KEV (SSVC : automatisable), aucun correctif</description>
+    </item>
+    <item>
+      <title>CVE-2026-145693 - Exchange Server OWA : XSS zero-day via e-mail piégé (détournement de session webmail)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-145693</link>
+      <guid isPermaLink="false">b3635abadf4af6876f711e88b08ccc9f6b07d6055c21518b8f4d52d7ed89f4cb</guid>
+      <pubDate>Mon, 07 Dec 2026 07:20:00 +0100</pubDate>
+      <description>Produit : Microsoft Exchange Server Subscription Edition (tous niveaux de mise à jour) ; 2016/2019 non supportés | CVE : CVE-2026-145693 | CVSS : 9.3 (presse, barème non précisé) | Exploitation : Exploitation active (Microsoft), KEV non confirmé, mitigation d'urgence (EM Service/EOMT), correctif définitif en attente</description>
+    </item>
+    <item>
+      <title>CVE-2026-97631 - PXEcute : écriture hors limites dans le pilote PXE de TianoCore EDK II (UEFI), sous Secure Boot</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-97631</link>
+      <guid isPermaLink="false">6034f1c5e02ed87c2375b4b534d18711a59c96f27fb320dc83655d78df1cebb8</guid>
+      <pubDate>Sun, 06 Dec 2026 19:10:00 +0100</pubDate>
+      <description>Produit : TianoCore EDK II NetworkPkg/UefiPxeBcDxe (firmwares AMI, Insyde, HPE, Supermicro, Lenovo, Dell ; OVMF/XCP-ng) | CVE : CVE-2026-97631 | CVSS : 9.5 (CVSS 4.0) / 8.8 (CVSS 3.1 Red Hat, SUSE) | Exploitation : Aucune exploitation rapportée, chaîne démontrée en laboratoire par Google, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-64883 - dotCMS : traversée de chemin WebDAV menant à une RCE (GHSA-x8gg-g5v6-gvrq, SI-78)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-64883</link>
+      <guid isPermaLink="false">3043e55ff0905ad3fe2b862370ea0e662908a77d3c4bad32a16e92cfc8e09f82</guid>
+      <pubDate>Sun, 06 Dec 2026 14:15:00 +0100</pubDate>
+      <description>Produit : dotCMS avant 26.10.19-01 ; LTS 25.07.10 avant LTS v21 | CVE : CVE-2026-64883 | CVSS : 9.4 (CVSS 4.0) | Exploitation : PoC public (2026-12-06), aucune exploitation rapportée, non KEV (confirmation Ostorlab + avis GHSA)</description>
+    </item>
+    <item>
+      <title>CVE-2026-138715 / CVE-2026-138716 / CVE-2026-138721 / CVE-2026-138723 / CVE-2026-142041 (+ CVE-2026-138718) - WatchGuard Endpoint Security (Windows) : 6 failles critiques (RCE parseur POP3, UAF, dépassements de tampon), WGSA-2026-00013</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-138715</link>
+      <guid isPermaLink="false">7a573752959073262596ed5c80163d486baee1dd45637f73fe15441728303a52</guid>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0100</pubDate>
+      <description>Produit : WatchGuard Endpoint Security pour Windows &lt; 8.00.26.00013 | CVE : CVE-2026-138715 / CVE-2026-138716 / CVE-2026-138721 / CVE-2026-138723 / CVE-2026-142041 (+ CVE-2026-138718) | CVSS : 9.5 / 9.0 / 9.5 / 9.3 / 9.1 (CVSS 4.0) | Exploitation : Aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>OpenMage LTS (fork Magento 1) : injection SQL via API média + web shell, GHSA-qjwx-wccq-qmj5</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">536a185aef81e59356390107b1641a2038216ea4e792978d31cf72b05585c446</guid>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0100</pubDate>
+      <description>Produit : OpenMage LTS 20.18.5 et antérieures, 20.19.0 à 20.19.3, 21.0.0-beta1 à beta6 | CVE : non attribuée | CVSS : 6.6 (7.2 selon les mainteneurs) | Exploitation : Exploitation active (un magasin compromis), non KEV (confirmation presse + avis GHSA)</description>
+    </item>
+    <item>
+      <title>CVE-2026-90436 (+ faille d'élévation sans CVE) - 4EverAble2Shell : RCE Apache Axis (API Legacy) + élévation de privilèges vers root</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-90436</link>
+      <guid isPermaLink="false">6183be557574c6939efabffa0ace77b66fc3cb7145e681b4a6d53ac8385aeff3</guid>
+      <pubDate>Sat, 05 Dec 2026 14:20:00 +0100</pubDate>
+      <description>Produit : N-able N-central (2026.4 avant Hotfix 3 / build 2026.4.1.39, API Legacy activée) | CVE : CVE-2026-90436 (+ faille d'élévation sans CVE) | CVSS : non évalué | Exploitation : Exploitation active (Huntback, depuis 2026-11-12), CISA KEV (ajout 2026-11-18), PoC public</description>
+    </item>
+    <item>
+      <title>CVE-2026-136858 - MISE À JOUR : TeamCity, tentatives d'exploitation observées (watchTowr) et correctifs publiés</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-136858</link>
+      <guid isPermaLink="false">1e9d39dd58ab6dc12aecc321ea389ba4292ff05b918d914d55a3ff29a62f3ebd</guid>
+      <pubDate>Sat, 05 Dec 2026 13:10:00 +0100</pubDate>
+      <description>Produit : JetBrains TeamCity On-Premises (corrigé en 2026.1.7 / 2026.2.3 / 2026.3 ; plugin de correctif dès 2021.2) | CVE : CVE-2026-136858 | CVSS : 9.1 | Exploitation : Tentatives d'exploitation observées (watchTowr, 2026-12-03, leurres), compromission en production non confirmée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-124469 / CVE-2026-124450 / CVE-2026-124490 / CVE-2026-32238 / CVE-2026-24849 (+ 3 autres CVE) - OpenEMR : chaîne de failles critiques (injection SQL, traversée de chemin, écriture de fichier/RCE, injection de commande)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-124469</link>
+      <guid isPermaLink="false">3e21342fb6946c77032c480ec4108e12efd9d8c9b2d53d7756ebfdddf130f4b8</guid>
+      <pubDate>Sat, 05 Dec 2026 11:15:00 +0100</pubDate>
+      <description>Produit : OpenEMR (corrigé en 8.5.0) | CVE : CVE-2026-124469 / CVE-2026-124450 / CVE-2026-124490 / CVE-2026-32238 / CVE-2026-24849 (+ 3 autres CVE) | CVSS : 9.4 / 9.3 / 9.4 / 9.1 / 9.9 (GitHub) (CVSS 3.x) | Exploitation : Exploitation active (VulnCheck, depuis le 2026-11-09), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-139934 - MISE À JOUR : Azure API Management Classic, désormais au CISA KEV et exploité contre des entreprises énergétiques norvégiennes</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-139934</link>
+      <guid isPermaLink="false">6112a04e0a91b7eced408dec93765a9cfe9e4fe6bf57a6e8e00ef7887a7a4c7e</guid>
+      <pubDate>Sat, 05 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Microsoft Azure API Management Classic (Developer, Basic, Standard, Premium) | CVE : CVE-2026-139934 | CVSS : 9.8 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-04, échéance 2026-12-07)</description>
+    </item>
+    <item>
+      <title>CVE-2026-80325 / CVE-2026-80326 - PingIDM (ex-ForgeRock IDM) : exécution de scripts via validation de politique + contournement de contrôle d'accès</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-80325</link>
+      <guid isPermaLink="false">415e4d77fda1483f1f07c95e100bbc4ca7c34987ebdc722681907dfc1d1603ed</guid>
+      <pubDate>Sat, 05 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Ping Identity PingIDM (versions non précisées) | CVE : CVE-2026-80325 / CVE-2026-80326 | CVSS : 9.3 / 9.3 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-04, échéance 2026-12-07)</description>
+    </item>
+    <item>
+      <title>CVE-2026-124827 - Django4Shell : écriture de fichier arbitraire / RCE via GeoDjango RasterField</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-124827</link>
+      <guid isPermaLink="false">83e54222a283fe6bb265c946fda9737f700e2c11d9b052b6dfdc7aadb43f816b</guid>
+      <pubDate>Sat, 05 Dec 2026 10:05:00 +0100</pubDate>
+      <description>Produit : Django 6.1, 6.0, 5.2 et main avec django.contrib.gis (corrigé en 6.1.4 / 6.0.11 / 5.2.20) | CVE : CVE-2026-124827 | CVSS : 9.0 (presse ; gravité High selon Django) | Exploitation : Détails d'exploitation publics, aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-139934 - Azure API Management (tiers Classic) : élévation de privilèges / autorisation incorrecte</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-139934</link>
+      <guid isPermaLink="false">96455014e2bb57181d547f54007b824e6fbf391cdfde93caf7d90a9c7b47a32b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:15:00 +0100</pubDate>
+      <description>Produit : Microsoft Azure API Management Classic (Developer, Basic, Standard, Premium) | CVE : CVE-2026-139934 | CVSS : 9.8 | Exploitation : Exploitation détectée (Microsoft, CERT-FR), KEV non confirmé, correctif côté service (19/11), rotation des secrets requise</description>
+    </item>
+    <item>
+      <title>CVE-2026-133323 / CVE-2026-133324 / CVE-2026-133275 / CVE-2026-133303 / CVE-2026-133311 - MISE À JOUR : Mitel MiCollab AWV (RCE + contournement d'authentification), désormais au CISA KEV</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133323</link>
+      <guid isPermaLink="false">f4595e7786a9741436f965140fc71e076814056a4ffa9e6e97c0bbc5dfbf4dda</guid>
+      <pubDate>Fri, 04 Dec 2026 20:15:00 +0100</pubDate>
+      <description>Produit : Mitel MiCollab 10.3.0.18 et antérieures | CVE : CVE-2026-133323 / CVE-2026-133324 / CVE-2026-133275 / CVE-2026-133303 / CVE-2026-133311 | CVSS : non évalué (une CVE à 10.0 selon la presse) | Exploitation : Exploitation active, CISA KEV (ajout 2026-11-25, échéance 2026-11-28 sauf CVE-2026-133311 : 2026-12-09)</description>
+    </item>
+    <item>
+      <title>CVE-2026-108144 / CVE-2026-108145 / CVE-2026-87904 / CVE-2026-93025 / CVE-2026-108142 - Veeam Backup &amp; Replication : prise de contrôle admin non authentifiée (KB4948, 7 failles critiques)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-108144</link>
+      <guid isPermaLink="false">70c6d6c878d2f2920924aa38899a50e7bec87dd23bc0ada60c4f297fa2f82656</guid>
+      <pubDate>Fri, 04 Dec 2026 19:05:00 +0100</pubDate>
+      <description>Produit : Veeam Backup &amp; Replication 13.1.1.18 et antérieures (v13) ; v12 : 12.3.2 P4 requis | CVE : CVE-2026-108144 / CVE-2026-108145 / CVE-2026-87904 / CVE-2026-93025 / CVE-2026-108142 | CVSS : 9.5 / 9.4 / 9.4 / 9.4 / 9.1 (CVSS 4.0) | Exploitation : Aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-93648 (sans correctif) / CVE-2026-93647 / CVE-2026-93641 / CVE-2026-93642 / CVE-2026-137843 - Zimbra : XSS stockées critiques (webmail Classic/Modern) + contournement de délégation loginAs (Rapid7)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-93648</link>
+      <guid isPermaLink="false">e09177dbbfe9babd4df2e8bb532282f2b73ee0e783304a8b3e4f63aa29f33a44</guid>
+      <pubDate>Fri, 04 Dec 2026 18:35:00 +0100</pubDate>
+      <description>Produit : Zimbra Collaboration Suite 10.1.x (jusqu'à 10.1.21 ; 10.1.22 sans correctif pour CVE-2026-93648) | CVE : CVE-2026-93648 (sans correctif) / CVE-2026-93647 / CVE-2026-93641 / CVE-2026-93642 / CVE-2026-137843 | CVSS : 9.3 (XSS) / 8.1 (loginAs) | Exploitation : PoC public, aucune exploitation rapportée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-121827 - ManageEngine Applications Manager : socket de gestion sans authentification, RCE</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-121827</link>
+      <guid isPermaLink="false">8f5a81c1199936221dcf3eab281360a24d6d34ddb4a9c638be06619639c8ae7d</guid>
+      <pubDate>Fri, 04 Dec 2026 18:35:00 +0100</pubDate>
+      <description>Produit : ManageEngine Applications Manager builds 182800 et antérieures | CVE : CVE-2026-121827 | CVSS : 9.8 | Exploitation : Aucune exploitation confirmée, pas de PoC public, non KEV (confirmation presse uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-133323 / CVE-2026-133324 / CVE-2026-133275 / CVE-2026-133303 / CVE-2026-133311 (+ failles sans CVE, MISA-2026-0015) - Mitel MiCollab / MiVB SVI : RCE + contournement d'authentification non authentifiés (MISA-2026-0012 / 0015)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-133323</link>
+      <guid isPermaLink="false">1ae498a0b237856544771945d7f4b53a7b9c5cc67590fa747f52f389e2b610ea</guid>
+      <pubDate>Fri, 04 Dec 2026 17:25:00 +0100</pubDate>
+      <description>Produit : Mitel MiCollab 10.3.0.18 et antérieures ; MiVoice Business Solution Virtual Instance R2.1.0.9-2 et antérieures | CVE : CVE-2026-133323 / CVE-2026-133324 / CVE-2026-133275 / CVE-2026-133303 / CVE-2026-133311 (+ failles sans CVE, MISA-2026-0015) | CVSS : non évalué | Exploitation : Exploitation active (CERT-FR, 2026-12-02/03), non KEV, correctifs en attente</description>
+    </item>
+    <item>
+      <title>CVE-2026-137285 / CVE-2026-137286 / CVE-2026-137287 - HPE Networking Central On-Premises : identifiants codés en dur (accès SSH admin) + élévation de privilèges API</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-137285</link>
+      <guid isPermaLink="false">c97ba9abcbaacd4d2516939443af4f92386ed108c8db86413e54f94941f4aca3</guid>
+      <pubDate>Fri, 04 Dec 2026 16:15:00 +0100</pubDate>
+      <description>Produit : HPE Networking Central On-Premises | CVE : CVE-2026-137285 / CVE-2026-137286 / CVE-2026-137287 | CVSS : 10.0 / 10.0 / 9.9 | Exploitation : Aucune exploitation connue (non précisé), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-127148 - CODESYS Control : écriture hors limites, RCE non authentifiée (VDE)</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-127148</link>
+      <guid isPermaLink="false">63a5513f9c1d5e184ec201f230402fb697cd92ac0d608b6a569c7bacad342f64</guid>
+      <pubDate>Fri, 04 Dec 2026 16:15:00 +0100</pubDate>
+      <description>Produit : CODESYS Control RTE (SL) et runtimes associés &lt; 3.5.22.50 ; runtimes Linux/embarqués &lt; 4.24.0.0 | CVE : CVE-2026-127148 | CVSS : 9.8 (v3.1) / 9.3 (v4.0) | Exploitation : Aucune exploitation confirmée, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-136858 - TeamCity : usurpation d'agent de build non authentifiée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-136858</link>
+      <guid isPermaLink="false">18691e84bf0d0a1e57f2f0d836db80a1d60ae5ef40c64b3c5fecff4bc47e18cb</guid>
+      <pubDate>Fri, 04 Dec 2026 16:15:00 +0100</pubDate>
+      <description>Produit : JetBrains TeamCity On-Premises | CVE : CVE-2026-136858 | CVSS : 9.1 | Exploitation : Exploitation non précisée, non KEV (confirmation presse uniquement)</description>
+    </item>
+    <item>
+      <title>CVE-2026-139281 - Linux kernel netfilter conntrack : contournement de pare-feu via fragments IPv6</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-139281</link>
+      <guid isPermaLink="false">5bf1bffb7b7d4a7fc7c51c3038ba7a6d5e8c548264e5f9699f01b166e7318849</guid>
+      <pubDate>Fri, 04 Dec 2026 16:15:00 +0100</pubDate>
+      <description>Produit : Linux kernel (nf_conntrack, réassemblage IPv6) | CVE : CVE-2026-139281 | CVSS : 9.1 | Exploitation : Aucune exploitation confirmée, non KEV</description>
+    </item>
+    <item>
+      <title>4HTTP2SHELL (alias 4HTTP2ROOT) : injection SQL + RCE Cacti, GHSA-5x85-g4vc-gq53</title>
+      <link>https://github.com/alb-uss/vulnerabilityfeed</link>
+      <guid isPermaLink="false">5894b9daf3e88b561f58dafe1e34f09ac56603b492fc7e12fb938b1a57702d6c</guid>
+      <pubDate>Fri, 04 Dec 2026 15:10:00 +0100</pubDate>
+      <description>Produit : Cacti Core 1.2.31 et antérieures | CVE : non attribuée | CVSS : 8.8 (chemin authentifié ; chemin invité non évalué) | Exploitation : Exploitation active (watchTowr, Previdian), PoC public, non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-87887 - Acronis Backup plugin (cPanel/WHM, Plesk) : autorisation incorrecte</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-87887</link>
+      <guid isPermaLink="false">945c306930c63b118e65becfb85fcb4c49ad55a324090f891b5a4c5b2167f012</guid>
+      <pubDate>Fri, 04 Dec 2026 14:58:00 +0100</pubDate>
+      <description>Produit : Acronis Backup plugin cPanel/WHM et Plesk (Linux) | CVE : CVE-2026-87887 | CVSS : 7.5 | Exploitation : Exploitation active, CISA KEV (ajout 2026-12-03)</description>
+    </item>
+    <item>
+      <title>CVE-2026-58073 / CVE-2026-58072 - Veeam VSPC : contournement d'authentification agent + écriture de fichier</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-58073</link>
+      <guid isPermaLink="false">960194d5cb6fee7668871051f85aab49e23be0fbd0644a554dc887fa36019208</guid>
+      <pubDate>Fri, 04 Dec 2026 14:58:00 +0100</pubDate>
+      <description>Produit : Veeam Service Provider Console &lt; 9.3.0.35057 | CVE : CVE-2026-58073 / CVE-2026-58072 | CVSS : 9.5 / 9.0 | Exploitation : Exploitation active (Cyber Centre CA, 2026-12-02), non KEV</description>
+    </item>
+    <item>
+      <title>CVE-2026-137330 - vBulletin2Shell : RCE non authentifiée</title>
+      <link>https://www.cve.org/CVERecord?id=CVE-2026-137330</link>
+      <guid isPermaLink="false">f1f442bcae75145f27b2d216d81ef9603d3f1b3e53eadfa8f62f65777fccf0b9</guid>
+      <pubDate>Fri, 04 Dec 2026 14:58:00 +0100</pubDate>
+      <description>Produit : vBulletin 6.2.x (avant Patch Level 1) | CVE : CVE-2026-137330 | CVSS : 9.8 | Exploitation : PoC public, aucune attaque confirmée, non KEV</description>
+    </item>
+  </channel>
+</rss>
