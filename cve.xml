@@ -5,7 +5,7 @@
     <link>https://github.com/alb-uss/vulnerabilityfeed</link>
     <description>Veille des vulnérabilités critiques</description>
     <language>fr</language>
-    <atom:link href="https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/cve.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Thu, 10 Dec 2026 19:08:00 +0100</lastBuildDate>
     <item>
       <title>CVE-2026-94302 / CVE-2026-94303 - Janitza UMG série PRO : écritures de configuration sans authentification et firmware non signé (VDE-2026-106)</title>

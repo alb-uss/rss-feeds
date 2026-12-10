@@ -4,7 +4,7 @@ Deux flux RSS de veille cybersécurité.
 
 | Flux | Adresse |
 |---|---|
-| Vulnérabilités critiques | https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/feed.xml |
+| Vulnérabilités critiques | https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/cve.xml |
 | Fuites de données | https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/fuites.xml |
 
 Les entrées sur les fuites indiquent leur fiabilité : une revendication d'un acteur malveillant n'est pas un fait établi.
