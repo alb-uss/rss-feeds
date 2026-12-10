@@ -1,9 +1,12 @@
 # vulnerabilityfeed
 
-Flux RSS des vulnérabilités critiques (nouvelles failles et mises à jour).
+Deux flux RSS de veille cybersécurité.
 
-**Adresse du flux :** https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/feed.xml
+| Flux | Adresse |
+|---|---|
+| Vulnérabilités critiques | https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/feed.xml |
+| Fuites de données | https://raw.githubusercontent.com/alb-uss/vulnerabilityfeed/main/fuites.xml |
 
-Chaque entrée indique le produit, la CVE, le score CVSS et l'état d'exploitation. Les entrées de plus de 30 jours sont retirées.
+Les entrées sur les fuites indiquent leur fiabilité : une revendication d'un acteur malveillant n'est pas un fait établi.
 
-Veille automatisée : vérifiez chaque information auprès de l'éditeur avant d'agir.
+Veille automatisée : vérifiez chaque information auprès de la source avant d'agir.
